@@ -115,12 +115,12 @@ function toggleList() {
 </script>
 
 <h2 >Book & Book Chapter</h2>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">视觉计算</div><img src='images/paper/Book_微视觉计算.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">视觉计算</div><img src='images/paper/Book_微视觉计算.jpg' alt="sym" width="30%"></div></div>
 <div class='paper-box-text' markdown="1">>
 
 《视觉计算：微视觉计算场景与应用》
 
- 余梓彤, **叶硕**，操晓春. 2026. <span style="color: yellow;">（获国家出版基金项目、“十四五”国家重点图书出版规划项目）
+ 余梓彤, **叶硕**，操晓春. 2026. <span style="color: black;">（获国家出版基金项目、“十四五”国家重点图书出版规划项目）
 </div>
 </div>
 
