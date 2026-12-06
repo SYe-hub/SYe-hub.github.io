@@ -87,22 +87,25 @@ function toggleList() {
 - [2025.08] &nbsp; One paper on fine-grained image retrieval is accepted to **KBS**, congrating to Yuetian.
 
 
-<a onclick="toggleList()" id='more'>Show more</a >
-<div id="hiddenList" style="display:none;">
+<a onclick="toggleSection('newsList', 'newsMore', 'newsLess'); return false;" id="newsMore" href="#">Show more</a>
+
+<div id="newsList" style="display:none;">
   {% capture hidden_list %}
 - [2025.07] &nbsp; One paper on image retrieval is accepted to **IEEE TNNLS**.
 - [2025.03] &nbsp; One paper on fine-grained visual categorization is accepted to **Pattern Recognition**.
 - [2025.01] &nbsp; One paper on fine-grained image retrieval is accepted to **Neurocomputing**.
 - [2024.09] &nbsp; Successfully completed a research project funded by the FRFCU.
-- [2024.07] &nbsp; One paper on few-shot learning is accepted to **ACM MM'24**. 
-- [2024.06] &nbsp; One paper on few-shot learning is accepted to **IEEE TETCI**. 
-- [2024.04] &nbsp; One paper on model compression is accepted to **IEEE TNNLS**. 
+- [2024.07] &nbsp; One paper on few-shot learning is accepted to **ACM MM'24**.
+- [2024.06] &nbsp; One paper on few-shot learning is accepted to **IEEE TETCI**.
+- [2024.04] &nbsp; One paper on model compression is accepted to **IEEE TNNLS**.
 - [2024.04] &nbsp; One paper on information bottleneck is accepted to **IVC**.
-
   {% endcapture %}
   {{ hidden_list | markdownify }}
 </div>
-<a onclick="toggleList()" id='less' style='display:none;'>Show less</a >
+
+<a onclick="toggleSection('newsList', 'newsMore', 'newsLess'); return false;" id="newsLess" href="#" style="display:none;">
+  Show less
+</a>
 <script>
 function toggleList() {
     var list = document.getElementById('hiddenList');
