@@ -126,10 +126,7 @@ function toggleList() {
 
 <div class="paper-box-text" style="flex: 1; max-width: none; padding-left: 0;" markdown="1">
 
-《视觉计算：微视觉计算场景与应用》<br>
-
-余梓彤, **叶硕**，操晓春 <br>
-
+《视觉计算：微视觉计算场景与应用》. 余梓彤, **叶硕**，操晓春 <br>
 （获国家出版基金项目、“十四五”国家重点图书出版规划项目. 2026. ）
 
 </div>
