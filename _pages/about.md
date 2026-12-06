@@ -115,12 +115,21 @@ function toggleList() {
 </script>
 
 <h2 >Book & Book Chapter</h2>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">视觉计算</div><img src='images/paper/Book_微视觉计算.jpg' alt="sym" width="30%"></div></div>
-<div class='paper-box-text' markdown="1">>
+<div class="paper-box" style="display: flex; align-items: center; gap: 30px;">
+
+<div class="paper-box-image" style="flex: 0 0 150px; max-width: 150px; padding: 0;">
+    <div>
+        <div class="badge">视觉计算</div>
+        <img src="images/paper/Book_微视觉计算.jpg" alt="sym" style="width: 100%;">
+    </div>
+</div>
+
+<div class="paper-box-text" style="flex: 1; max-width: none; padding-left: 0;" markdown="1">
 
 《视觉计算：微视觉计算场景与应用》
 
- 余梓彤, **叶硕**，操晓春. 2026. <span style="color: black;">（获国家出版基金项目、“十四五”国家重点图书出版规划项目）
+余梓彤, **叶硕**，操晓春. 2026. <span style="color: black;">（获国家出版基金项目、“十四五”国家重点图书出版规划项目）</span>
+
 </div>
 </div>
 
