@@ -22,11 +22,11 @@ I have published over 30 peer-reviewed papers, most of which appear in top-tier 
 
 My research interests span multiple areas of **Subtle Visual Computing**, including **Multimodal Large Language Models**, **Air-Ground Collaborative Perception**, and **AI4Science**:
 
-- MLLMs: Integrate information from vision, language, and other modalities, with a focus on fine-grained multimodal understanding, the perception and representation of low-observability visual evidence, efficient adaptation and reuse of vision foundation models, and trustworthy multimodal intelligent systems.
+- MLLMs &nbsp;: Integrate information from vision, language, and other modalities, with a focus on fine-grained multimodal understanding, the perception and representation of low-observability visual evidence, efficient adaptation and reuse of vision foundation models, and trustworthy multimodal intelligent systems.
 
-- Air-Ground Collaborative Perception: Investigate collaborative perception and intelligent understanding across ground, low-altitude aerial, and remote sensing platforms, with an emphasis on information complementarity across heterogeneous viewpoints. Research also focuses on 3D motion understanding, trajectory prediction, and intention reasoning under complex environments and partial observability.
+- Air-Ground Collaborative Perception &nbsp;: Investigate collaborative perception and intelligent understanding across ground, low-altitude aerial, and remote sensing platforms, with an emphasis on information complementarity across heterogeneous viewpoints. Research also focuses on 3D motion understanding, trajectory prediction, and intention reasoning under complex environments and partial observability.
 
-- AI4Science: Leverage artificial intelligence to address complex scientific problems, with a focus on early cancer screening and recognition based on odor molecules and volatile organic compound (VOC) fingerprints, as well as interdisciplinary AI applications in life sciences and materials science.
+- AI4Science &nbsp;: Leverage artificial intelligence to address complex scientific problems, with a focus on early cancer screening and recognition based on odor molecules and volatile organic compound (VOC) fingerprints, as well as interdisciplinary AI applications in life sciences and materials science.
 </div>
 
 <!--  -->
