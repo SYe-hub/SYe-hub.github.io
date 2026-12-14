@@ -19,14 +19,11 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I am currently a postdoctoral researcher at Tsinghua University and a fellow of the <a href="https://mp.weixin.qq.com/s/Vg4eWDBCEsrOcErfIuMkIw" title=""> Macao Young Scholars Program </a> （国家级博士后项目）, conducting my research at Great Bay University and Macau University of Science and Technology, advised by Prof. <a href="https://www.sigs.tsinghua.edu.cn/xst/main.htm" title=""> Shutao Xia</a>, Prof. <a href="https://zitong-yu.github.io/yzt/" title=""> Zitong Yu</a>, and Prof. <a href="https://www.must.edu.mo/cn/sgs/1038-academic/fi/stall-intro/12020-liang-yanyan" title=""> Yanyan Liang</a>. I received my Ph.D. in 2024 from Huazhong University of Science and Technology (HUST), advised by Prof. <a href="http://bmal.hust.edu.cn/info/1005/1091.htm" title=""> Xinge You</a> and worked closely Prof. <a href="https://www.comp.hkbu.edu.hk/~ymc/" title=""> Yiu-ming Cheung</a>.
 I have published over 30 peer-reviewed papers, most of which appear in top-tier journals and conferences, such as TPAMI, IJCV, and ACL, ACM MM. 
+My research interests span multiple areas of <strong>Subtle Visual Computing</strong>, including <strong>Multimodal Large Language Models</strong>, <strong>Air-Ground Collaborative Perception</strong>, and <strong>AI4Science</strong>:
 </div>
 
 
 <div style="text-align: justify;">
-
-<p>
-My research interests span multiple areas of <strong>Subtle Visual Computing</strong>, including <strong>Multimodal Large Language Models</strong>, <strong>Air-Ground Collaborative Perception</strong>, and <strong>AI4Science</strong>:
-</p>
 
 <ul>
 <li style="margin-bottom: 12px;">
@@ -34,7 +31,7 @@ My research interests span multiple areas of <strong>Subtle Visual Computing</st
 </li>
 
 <li style="margin-bottom: 12px;">
-<strong>Air-Ground Collaborative Perception:</strong> Investigate collaborative perception and intelligent understanding across ground, low-altitude aerial, and remote sensing platforms, with an emphasis on information complementarity across heterogeneous viewpoints. Research also focuses on 3D motion understanding, trajectory prediction, and intention reasoning under complex environments and partial observability.
+<strong>Air-Ground Collaborative Perception:</strong> Investigate collaborative perception and intelligent understanding across ground, low-altitude aerial, and remote sensing platforms. Research also focuses on 3D motion understanding, trajectory prediction, and intention reasoning under complex environments and partial observability.
 </li>
 
 <li>
