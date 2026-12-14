@@ -18,7 +18,15 @@ redirect_from:
 <div style="text-align: justify;">
 <span class='anchor' id='about-me'></span>
 I am currently a postdoctoral researcher at Tsinghua University and a fellow of the <a href="https://mp.weixin.qq.com/s/Vg4eWDBCEsrOcErfIuMkIw" title=""> Macao Young Scholars Program </a> （国家级博士后项目）, conducting my research at Great Bay University and Macau University of Science and Technology, advised by Prof. <a href="https://www.sigs.tsinghua.edu.cn/xst/main.htm" title=""> Shutao Xia</a>, Prof. <a href="https://zitong-yu.github.io/yzt/" title=""> Zitong Yu</a>, and Prof. <a href="https://www.must.edu.mo/cn/sgs/1038-academic/fi/stall-intro/12020-liang-yanyan" title=""> Yanyan Liang</a>. I received my Ph.D. in 2024 from Huazhong University of Science and Technology (HUST), advised by Prof. <a href="http://bmal.hust.edu.cn/info/1005/1091.htm" title=""> Xinge You</a> and worked closely Prof. <a href="https://www.comp.hkbu.edu.hk/~ymc/" title=""> Yiu-ming Cheung</a>.
-I have published over 20 peer-reviewed papers, most of which appear in top-tier journals and conferences, such as TPAMI, IJCV, and ACL, ACM MM. My research interests include computer vision and multimodal learning.
+I have published over 30 peer-reviewed papers, most of which appear in top-tier journals and conferences, such as TPAMI, IJCV, and ACL, ACM MM. 
+
+My research interests span multiple areas of **Subtle Visual Computing**, including **Multimodal Large Language Models**, **Air-Ground Collaborative Perception**, and **AI4Science**:
+
+- MLLMs: Integrate information from vision, language, and other modalities, with a focus on fine-grained multimodal understanding, the perception and representation of low-observability visual evidence, efficient adaptation and reuse of vision foundation models, and trustworthy multimodal intelligent systems.
+
+- Air-Ground Collaborative Perception: Investigate collaborative perception and intelligent understanding across ground, low-altitude aerial, and remote sensing platforms, with an emphasis on information complementarity across heterogeneous viewpoints. Research also focuses on 3D motion understanding, trajectory prediction, and intention reasoning under complex environments and partial observability.
+
+- AI4Science: Leverage artificial intelligence to address complex scientific problems, with a focus on early cancer screening and recognition based on odor molecules and volatile organic compound (VOC) fingerprints, as well as interdisciplinary AI applications in life sciences and materials science.
 </div>
 
 <!--  -->
